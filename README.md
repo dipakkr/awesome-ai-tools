@@ -112,6 +112,7 @@ Whether you're a developer, designer, marketer, or content creator, we help you 
 | Tool Name | Main Use Cases | Suitable Job Roles | View Tool |
 |-----------|---------------|-------------------|-----------|
 | Skybox AI | • 360° environment creation<br>• VR content<br>• Panoramic scenes | • Game Developers<br>• VR Designers<br>• Architects | [View Tool](http://www.tooljunction.io/ai-tools/skybox-ai) |
+| Mint Modeler | • Text/image-to-3D GLB generation<br>• 8,573+ free CC0 1.0 3D models<br>• Hosted MCP server & REST API | • Game Developers<br>• 3D Artists & Blender Users<br>• Three.js & AI Developers | [View Tool](https://mint.gg/) |
 
 ## Academic & Writing
 
