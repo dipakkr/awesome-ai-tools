@@ -107,6 +107,7 @@ Whether you're a developer, designer, marketer, or content creator, we help you 
 | GPT4All | • Offline AI processing<br>• Private AI interactions<br>• Local language models | • Privacy Advocates<br>• Developers<br>• Researchers | [View Tool](http://www.tooljunction.io/ai-tools/gpt4all) |
 | Faraday.dev | • Offline LLM usage<br>• Private AI chat<br>• Customizable interactions | • Writers<br>• Educators<br>• Researchers | [View Tool](http://www.tooljunction.io/ai-tools/faraday-dev) |
 
+- **[Velorimi](https://velorimi.com)** - Story-first browser AI character chat & interactive visual novel theater with dynamic emotion sprites, editable memory, and worldbooks.
 ## 3D & VR
 
 | Tool Name | Main Use Cases | Suitable Job Roles | View Tool |
