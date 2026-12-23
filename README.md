@@ -124,6 +124,7 @@ Whether you're a developer, designer, marketer, or content creator, we help you 
 | Tool Name | Main Use Cases | Suitable Job Roles | View Tool |
 |-----------|---------------|-------------------|-----------|
 | GeoSpy AI | • Image location analysis<br>• Geographic verification<br>• Investigation support | • Researchers<br>• Investigators<br>• Journalists | [View Tool](http://www.tooljunction.io/ai-tools/geospy-ai) |
+| Health Vietnam | • 60 browser-private clinical calculators & 52 health quizzes<br>• Zero-auth Remote MCP (12 read-only tools) & 5 SKILL.md skills<br>• 134,700+ Vietnam medical & BHYT facilities across 15 languages | • Clinicians & Medical Students<br>• Health & Clinical AI Researchers<br>• AI Agent Developers | [View Tool](https://github.com/healthvietnam/healthvietnam.com) |
 
 ---
 
