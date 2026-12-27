@@ -124,6 +124,7 @@ Whether you're a developer, designer, marketer, or content creator, we help you 
 | Tool Name | Main Use Cases | Suitable Job Roles | View Tool |
 |-----------|---------------|-------------------|-----------|
 | GeoSpy AI | • Image location analysis<br>• Geographic verification<br>• Investigation support | • Researchers<br>• Investigators<br>• Journalists | [View Tool](http://www.tooljunction.io/ai-tools/geospy-ai) |
+| IPtorch | • Mechanical patent prior-art search<br>• Element-by-element claim charts<br>• Free public remote MCP connector | • Patent Attorneys<br>• Patent Agents<br>• R&D & IP Teams | [View Tool](https://iptorch.com/) |
 
 ---
 
