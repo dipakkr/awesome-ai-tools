@@ -98,6 +98,7 @@ Whether you're a developer, designer, marketer, or content creator, we help you 
 |-----------|---------------|-------------------|-----------|
 | Cheat Layer | • No-code automation<br>• Business process automation<br>• Task management | • Business Owners<br>• Operations Managers<br>• Team Leaders | [View Tool](http://www.tooljunction.io/ai-tools/cheat-layer) |
 | timeOS | • Meeting note automation<br>• Transcription services<br>• Follow-up management | • Project Managers<br>• Team Leaders<br>• Executives | [View Tool](http://www.tooljunction.io/ai-tools/timeos) |
+| NeoMundi Agentic Metrology | • Compare n8n mission records<br>• Inspect model observations | • Automation engineers<br>• QA engineers | [View Tool](https://github.com/neomundi-io/n8n-nodes-neomundi) |
 
 ## AI Chatbots & Assistants
 
