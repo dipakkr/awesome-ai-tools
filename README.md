@@ -106,6 +106,7 @@ Whether you're a developer, designer, marketer, or content creator, we help you 
 | ChatHub | • Multi-chatbot interaction<br>• Response comparison<br>• AI communication | • Researchers<br>• Content Creators<br>• Business Analysts | [View Tool](http://www.tooljunction.io/ai-tools/chathub) |
 | GPT4All | • Offline AI processing<br>• Private AI interactions<br>• Local language models | • Privacy Advocates<br>• Developers<br>• Researchers | [View Tool](http://www.tooljunction.io/ai-tools/gpt4all) |
 | Faraday.dev | • Offline LLM usage<br>• Private AI chat<br>• Customizable interactions | • Writers<br>• Educators<br>• Researchers | [View Tool](http://www.tooljunction.io/ai-tools/faraday-dev) |
+| [Alook](https://alook.ai/claude-group-chat) | Open-source (Apache-2.0) multiplayer AI team chat for teams, clients & local coding agents (Claude Code, Codex, OpenCode) | Free / Open Source |
 
 ## 3D & VR
 
